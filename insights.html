@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vu Insights - Thought Leadership & Analytics Expertise</title>
+    <meta name="description" content="Stay updated with the latest insights on AI, analytics, and digital transformation from VuAnalytics experts. Thought leadership, whitepapers, and practical guides.">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Vu Insights - Thought Leadership & Analytics Expertise">
+    <meta property="og:description" content="Latest insights on AI, analytics, and digital transformation from VuAnalytics experts.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vuanalytics.com/insights.html">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Vu Insights - Thought Leadership & Analytics Expertise">
+    <meta name="twitter:description" content="Latest insights on AI, analytics, and digital transformation from VuAnalytics experts.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'display': ['Space Grotesk', 'sans-serif'],
+                        'body': ['Inter', 'sans-serif']
+                    },
+                    colors: {
+                        'navy': '#0F172A',
+                        'teal': '#14B8A6',
+                        'graphite': '#374151',
+                        'charcoal': '#1F2937'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Styles -->
+    <style>
+        /* Custom animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        /* Scroll animations */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+        
+        .animate-on-scroll.animate-in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Background effects */
+        .hero-bg {
+            background: linear-gradient(135deg, #0F172A 0%, #1F2937 50%, #0F172A 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 20%, rgba(20, 184, 166, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 80%, rgba(20, 184, 166, 0.05) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        
+        /* Glassmorphism effects */
+        .glass-dark {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #1F2937;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: #14B8A6;
+            border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0D9488;
+        }
+        
+        /* Article cards */
+        .article-card {
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .article-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(20, 184, 166, 0.1);
+        }
+        
+        .article-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(20, 184, 166, 0.1), transparent);
+            transition: left 0.5s ease;
+        }
+        
+        .article-card:hover::before {
+            left: 100%;
+        }
+        
+        /* Featured article */
+        .featured-article {
+            background: linear-gradient(135deg, rgba(20, 184, 166, 0.1), rgba(59, 130, 246, 0.1));
+            border: 1px solid rgba(20, 184, 166, 0.2);
+        }
+        
+        /* Category badges */
+        .category-badge {
+            font-size: 0.75rem;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-weight: 600;
+        }
+        
+        .category-strategy { background: #3B82F6; color: white; }
+        .category-technology { background: #10B981; color: white; }
+        .category-analytics { background: #F59E0B; color: white; }
+        .category-innovation { background: #8B5CF6; color: white; }
+    </style>
+</head>
+<body class="bg-navy text-white font-body">
+    <!-- Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass-dark">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-teal-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-chart-line text-white text-lg"></i>
+                    </div>
+                    <span class="text-xl font-display font-bold text-white">VuAnalytics</span>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">About</a>
+                    <a href="services.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Services</a>
+                    <a href="case-studies.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Case Studies</a>
+                    <a href="insights.html" class="text-white hover:text-teal-400 transition-colors font-medium">Insights</a>
+                    <a href="contact.html" class="bg-teal-600 hover:bg-teal-700 text-white px-6 py-2 rounded-lg transition-colors font-medium">Contact</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="index.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">About</a>
+                    <a href="services.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Services</a>
+                    <a href="case-studies.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Case Studies</a>
+                    <a href="insights.html" class="text-white hover:text-teal-400 transition-colors font-medium">Insights</a>
+                    <a href="contact.html" class="bg-teal-600 hover:bg-teal-700 text-white px-6 py-2 rounded-lg transition-colors font-medium text-center">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg pt-32 pb-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-4xl md:text-6xl font-display font-bold text-white mb-6 animate-on-scroll">
+                    Vu Insights
+                </h1>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto animate-on-scroll">
+                    Thought leadership and practical insights from our analytics experts. Stay ahead with the latest trends, strategies, and best practices in AI and data analytics.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Article -->
+    <section class="py-20 bg-charcoal">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="featured-article rounded-lg p-8 animate-on-scroll">
+                    <div class="flex items-center mb-4">
+                        <span class="category-badge category-strategy">Featured</span>
+                        <span class="ml-4 text-sm text-gray-400">8 min read</span>
+                    </div>
+                    <h2 class="text-3xl font-display font-bold text-white mb-4">
+                        Building Your AI Strategy for 2025: A Practical Framework
+                    </h2>
+                    <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                        A comprehensive framework for developing AI strategy that delivers measurable business impact, including assessment tools, implementation roadmap, and success metrics. Learn how to align AI initiatives with business objectives and create sustainable competitive advantage.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-gradient-to-br from-teal-500 to-blue-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-user text-white"></i>
+                            </div>
+                            <div>
+                                <div class="text-white font-semibold">Rahul Maheshwari</div>
+                                <div class="text-gray-400 text-sm">Oct 15, 2024</div>
+                            </div>
+                        </div>
+                        <button class="bg-teal-600 hover:bg-teal-700 text-white px-6 py-3 rounded-lg font-medium transition-colors">
+                            Read Article
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Articles Section -->
+    <section class="py-20 bg-navy">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6 animate-on-scroll">
+                    Latest Insights
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto animate-on-scroll">
+                    Explore our collection of articles, whitepapers, and practical guides on AI and analytics.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Article 1: AI Strategy -->
+                <article class="article-card bg-gray-800 rounded-lg overflow-hidden animate-on-scroll">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="category-badge category-strategy">Strategy</span>
+                            <span class="text-xs text-gray-400">8 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">
+                            Building Your AI Strategy for 2025: A Practical Framework
+                        </h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            A comprehensive framework for developing AI strategy that delivers measurable business impact, including assessment tools, implementation roadmap, and success metrics.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm text-gray-400">By Rahul Maheshwari</span>
+                            <span class="text-sm text-gray-400">Oct 15, 2024</span>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">AI Strategy</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Digital Transformation</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Business Value</span>
+                        </div>
+                        <button class="w-full bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg font-medium transition-colors">
+                            Read Article
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Article 2: RGM Analytics -->
+                <article class="article-card bg-gray-800 rounded-lg overflow-hidden animate-on-scroll">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="category-badge category-analytics">Analytics</span>
+                            <span class="text-xs text-gray-400">12 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">
+                            The Complete Guide to Revenue Growth Management Analytics
+                        </h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            Everything you need to know about implementing RGM analytics, from price elasticity modeling to promotion optimization and portfolio management.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm text-gray-400">By VuAnalytics Team</span>
+                            <span class="text-sm text-gray-400">Oct 8, 2024</span>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">RGM</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Pricing</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">FMCG</span>
+                        </div>
+                        <button class="w-full bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg font-medium transition-colors">
+                            Read Article
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Article 3: Data Platform Modernization -->
+                <article class="article-card bg-gray-800 rounded-lg overflow-hidden animate-on-scroll">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="category-badge category-technology">Technology</span>
+                            <span class="text-xs text-gray-400">10 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">
+                            Modernizing Your Data Platform: Lessons from the Field
+                        </h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            Real-world insights from data platform modernization projects, including common pitfalls, best practices, and ROI measurement approaches.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm text-gray-400">By Rahul Maheshwari</span>
+                            <span class="text-sm text-gray-400">Sep 30, 2024</span>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Data Platform</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Cloud Migration</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Best Practices</span>
+                        </div>
+                        <button class="w-full bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg font-medium transition-colors">
+                            Read Article
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Article 4: MLOps Best Practices -->
+                <article class="article-card bg-gray-800 rounded-lg overflow-hidden animate-on-scroll">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="category-badge category-technology">Technology</span>
+                            <span class="text-xs text-gray-400">6 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">
+                            MLOps Best Practices: From Prototype to Production
+                        </h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            Essential MLOps practices for ensuring your machine learning models perform reliably in production environments.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm text-gray-400">By VuAnalytics Team</span>
+                            <span class="text-sm text-gray-400">Sep 22, 2024</span>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">MLOps</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Machine Learning</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Production</span>
+                        </div>
+                        <button class="w-full bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg font-medium transition-colors">
+                            Read Article
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Article 5: Change Management -->
+                <article class="article-card bg-gray-800 rounded-lg overflow-hidden animate-on-scroll">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="category-badge category-strategy">Strategy</span>
+                            <span class="text-xs text-gray-400">7 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">
+                            Change Management in Analytics Transformations
+                        </h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            How to successfully manage organizational change during analytics transformations, with proven methodologies and success stories.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm text-gray-400">By Rahul Maheshwari</span>
+                            <span class="text-sm text-gray-400">Sep 15, 2024</span>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Change Management</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Analytics</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Transformation</span>
+                        </div>
+                        <button class="w-full bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg font-medium transition-colors">
+                            Read Article
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Article 6: Generative AI -->
+                <article class="article-card bg-gray-800 rounded-lg overflow-hidden animate-on-scroll">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="category-badge category-innovation">Innovation</span>
+                            <span class="text-xs text-gray-400">9 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">
+                            Generative AI in Business: Beyond the Hype
+                        </h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            Practical applications of Generative AI in business contexts, with real examples and implementation strategies.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm text-gray-400">By VuAnalytics Team</span>
+                            <span class="text-sm text-gray-400">Sep 8, 2024</span>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Generative AI</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Innovation</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Business Applications</span>
+                        </div>
+                        <button class="w-full bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg font-medium transition-colors">
+                            Read Article
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-20 bg-charcoal">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto text-center">
+                <div class="animate-on-scroll">
+                    <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6">
+                        Stay Ahead with Vu Insights
+                    </h2>
+                    <p class="text-xl text-gray-300 mb-8">
+                        Get the latest articles, whitepapers, and industry insights delivered to your inbox. Join thousands of analytics professionals who trust VuInsights for cutting-edge knowledge.
+                    </p>
+                    <form id="newsletter-form" class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+                        <input type="email" placeholder="Enter your email" class="bg-gray-800 text-white px-6 py-3 rounded-lg flex-1 focus:outline-none focus:ring-2 focus:ring-teal-500" required>
+                        <button type="submit" class="bg-teal-600 hover:bg-teal-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors">
+                            Subscribe
+                        </button>
+                    </form>
+                    <p class="text-sm text-gray-400 mt-4">
+                        No spam, unsubscribe anytime. We respect your privacy.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-teal-600 to-blue-600">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-display font-bold text-white mb-6 animate-on-scroll">
+                    Ready to Implement These Insights?
+                </h2>
+                <p class="text-xl text-white mb-8 animate-on-scroll">
+                    Let's discuss how we can help you apply these strategies to transform your business.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center animate-on-scroll">
+                    <a href="contact.html" class="bg-white text-teal-600 hover:bg-gray-100 px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300">
+                        Start a Conversation
+                    </a>
+                    <a href="services.html" class="border-2 border-white text-white hover:bg-white hover:text-teal-600 px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300">
+                        Explore Our Services
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 bg-teal-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-chart-line text-white text-lg"></i>
+                        </div>
+                        <span class="text-xl font-display font-bold text-white">VuAnalytics</span>
+                    </div>
+                    <p class="text-gray-300 mb-6 max-w-md">
+                        VuAnalytics is a next-generation consulting partner built at the intersection of strategy, AI, and execution. We help ambitious organizations turn their data ecosystems into engines of growth and transformation.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-teal-400 transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-teal-400 transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-teal-400 transition-colors">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-300 hover:text-teal-400 transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-teal-400 transition-colors">Services</a></li>
+                        <li><a href="case-studies.html" class="text-gray-300 hover:text-teal-400 transition-colors">Case Studies</a></li>
+                        <li><a href="insights.html" class="text-gray-300 hover:text-teal-400 transition-colors">Insights</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-teal-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Stay Updated</h4>
+                    <p class="text-gray-300 mb-4 text-sm">Get the latest insights on AI and analytics.</p>
+                    <form id="newsletter-form" class="flex">
+                        <input type="email" placeholder="Your email" class="bg-gray-800 text-white px-4 py-2 rounded-l-lg flex-1 focus:outline-none focus:ring-2 focus:ring-teal-500" required>
+                        <button type="submit" class="bg-teal-600 hover:bg-teal-700 text-white px-4 py-2 rounded-r-lg transition-colors">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400 text-sm">
+                    © 2024 VuAnalytics. All rights reserved. | Privacy Policy | Terms of Service
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.4.3/echarts.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

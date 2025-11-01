@@ -1,17 +1,68 @@
 [
   {
-    "title": "Rethinking RGM in the AI Era",
-    "summary": "How machine learning and price elasticity models are reshaping Revenue Growth Management for CPG leaders.",
-    "date": "Oct 2025"
+    "id": "ai-strategy-2025",
+    "title": "Building Your AI Strategy for 2025: A Practical Framework",
+    "category": "Strategy",
+    "author": "Rahul Maheshwari",
+    "date": "2024-10-15",
+    "readTime": "8 min read",
+    "excerpt": "A comprehensive framework for developing AI strategy that delivers measurable business impact, including assessment tools, implementation roadmap, and success metrics.",
+    "tags": ["AI Strategy", "Digital Transformation", "Business Value"],
+    "featured": true
   },
   {
-    "title": "From Data to Decisions: The Agile Analytics Playbook",
-    "summary": "Practical steps to bridge business and data science teams through Scrum frameworks.",
-    "date": "Sep 2025"
+    "id": "rgm-analytics-guide",
+    "title": "The Complete Guide to Revenue Growth Management Analytics",
+    "category": "Analytics",
+    "author": "VuAnalytics Team",
+    "date": "2024-10-08",
+    "readTime": "12 min read",
+    "excerpt": "Everything you need to know about implementing RGM analytics, from price elasticity modeling to promotion optimization and portfolio management.",
+    "tags": ["RGM", "Pricing", "Analytics", "FMCG"],
+    "featured": false
   },
   {
-    "title": "Synthetic Consumers & Generative AI",
-    "summary": "Exploring how GenAI personas accelerate product testing and innovation cycles.",
-    "date": "Aug 2025"
+    "id": "data-platform-modernization",
+    "title": "Modernizing Your Data Platform: Lessons from the Field",
+    "category": "Technology",
+    "author": "Rahul Maheshwari",
+    "date": "2024-09-30",
+    "readTime": "10 min read",
+    "excerpt": "Real-world insights from data platform modernization projects, including common pitfalls, best practices, and ROI measurement approaches.",
+    "tags": ["Data Platform", "Cloud Migration", "Best Practices"],
+    "featured": true
+  },
+  {
+    "id": "mlops-best-practices",
+    "title": "MLOps Best Practices: From Prototype to Production",
+    "category": "Technology",
+    "author": "VuAnalytics Team",
+    "date": "2024-09-22",
+    "readTime": "6 min read",
+    "excerpt": "Essential MLOps practices for ensuring your machine learning models perform reliably in production environments.",
+    "tags": ["MLOps", "Machine Learning", "Production"],
+    "featured": false
+  },
+  {
+    "id": "change-management-analytics",
+    "title": "Change Management in Analytics Transformations",
+    "category": "Strategy",
+    "author": "Rahul Maheshwari",
+    "date": "2024-09-15",
+    "readTime": "7 min read",
+    "excerpt": "How to successfully manage organizational change during analytics transformations, with proven methodologies and success stories.",
+    "tags": ["Change Management", "Analytics", "Transformation"],
+    "featured": false
+  },
+  {
+    "id": "genai-business-applications",
+    "title": "Generative AI in Business: Beyond the Hype",
+    "category": "Innovation",
+    "author": "VuAnalytics Team",
+    "date": "2024-09-08",
+    "readTime": "9 min read",
+    "excerpt": "Practical applications of Generative AI in business contexts, with real examples and implementation strategies.",
+    "tags": ["Generative AI", "Innovation", "Business Applications"],
+    "featured": true
   }
 ]

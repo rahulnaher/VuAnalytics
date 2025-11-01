@@ -1,32 +1,110 @@
 [
   {
-    "slug": "data-ai-strategy",
+    "id": "data-ai-strategy",
     "title": "Data & AI Strategy Consulting",
-    "description": "Define a data-driven vision, prioritize use cases, and align investments to business goals."
+    "icon": "🎯",
+    "description": "Business-aligned data transformations, analytics roadmaps, and use-case prioritization",
+    "features": [
+      "Analytics maturity assessment",
+      "Data strategy roadmapping",
+      "AI use case identification",
+      "ROI modeling & business case development"
+    ],
+    "deliverables": [
+      "Strategic data roadmap",
+      "AI implementation blueprint",
+      "Business case with ROI projections",
+      "Change management plan"
+    ]
   },
   {
-    "slug": "advanced-analytics-ml",
-    "title": "Advanced Analytics & Machine Learning",
-    "description": "Demand forecasting, price elasticity, consumer segmentation, and predictive modeling."
+    "id": "advanced-analytics",
+    "title": "Advanced Analytics & ML",
+    "icon": "🧠",
+    "description": "Demand forecasting, price elasticity, RGM, consumer segmentation, predictive modeling",
+    "features": [
+      "Demand forecasting & planning",
+      "Price elasticity modeling",
+      "Revenue Growth Management (RGM)",
+      "Consumer segmentation & targeting"
+    ],
+    "deliverables": [
+      "ML models & algorithms",
+      "Predictive analytics dashboards",
+      "Automated forecasting systems",
+      "Performance monitoring tools"
+    ]
   },
   {
-    "slug": "cloud-data-engineering",
+    "id": "cloud-engineering",
     "title": "Cloud & Data Engineering",
-    "description": "Azure-native pipelines, Databricks, Power BI, and modern data platform architecture."
+    "icon": "☁️",
+    "description": "Azure-native pipelines, Databricks, Power BI, Snowflake, modern data platforms",
+    "features": [
+      "Cloud data platform architecture",
+      "Data pipeline development",
+      "Real-time data processing",
+      "BI & reporting solutions"
+    ],
+    "deliverables": [
+      "Scalable data architecture",
+      "Automated ETL pipelines",
+      "Interactive dashboards",
+      "Data governance framework"
+    ]
   },
   {
-    "slug": "digital-transformation",
+    "id": "digital-transformation",
     "title": "Digital Transformation",
-    "description": "Product management, Agile delivery, change management, and automation frameworks."
+    "icon": "🔄",
+    "description": "Product management, Agile delivery, change management, automation frameworks",
+    "features": [
+      "Digital strategy development",
+      "Agile transformation",
+      "Process automation",
+      "Change management"
+    ],
+    "deliverables": [
+      "Digital transformation roadmap",
+      "Agile implementation plan",
+      "Automated workflows",
+      "Training & adoption programs"
+    ]
   },
   {
-    "slug": "insights-accelerators",
+    "id": "insights-platforms",
     "title": "Insights Platforms & Accelerators",
-    "description": "CapsuleIQ, Synthetic Persona Accelerator, and RGM playbooks for rapid insights."
+    "icon": "🚀",
+    "description": "CapsuleIQ, Synthetic Persona GenAI Accelerator, RGM dashboards, FMCG playbooks",
+    "features": [
+      "Pre-built analytics accelerators",
+      "Industry-specific solutions",
+      "GenAI-powered insights",
+      "Rapid deployment frameworks"
+    ],
+    "deliverables": [
+      "Analytics accelerators",
+      "Industry playbooks",
+      "GenAI solutions",
+      "Implementation templates"
+    ]
   },
   {
-    "slug": "training-capability",
+    "id": "training-capability",
     "title": "Training & Capability Building",
-    "description": "Upskill teams in data literacy, Power BI, RGM, and AI enablement."
+    "icon": "🎓",
+    "description": "Upskilling teams in data literacy, Power BI, RGM, and AI enablement",
+    "features": [
+      "Data literacy programs",
+      "Technical skill development",
+      "AI/ML training",
+      "Change management support"
+    ],
+    "deliverables": [
+      "Custom training programs",
+      "Skill assessment frameworks",
+      "Certification pathways",
+      "Knowledge transfer plans"
+    ]
   }
 ]

@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Studies - VuAnalytics</title>
+    <meta name="description" content="Explore real-world success stories and case studies from VuAnalytics' AI and analytics implementations across industries.">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Case Studies - VuAnalytics">
+    <meta property="og:description" content="Real-world success stories from our AI and analytics implementations.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vuanalytics.com/case-studies.html">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Case Studies - VuAnalytics">
+    <meta name="twitter:description" content="Real-world success stories from our AI and analytics implementations.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'display': ['Space Grotesk', 'sans-serif'],
+                        'body': ['Inter', 'sans-serif']
+                    },
+                    colors: {
+                        'navy': '#0F172A',
+                        'teal': '#14B8A6',
+                        'graphite': '#374151',
+                        'charcoal': '#1F2937'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Styles -->
+    <style>
+        /* Custom animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        /* Scroll animations */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+        
+        .animate-on-scroll.animate-in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Background effects */
+        .hero-bg {
+            background: linear-gradient(135deg, #0F172A 0%, #1F2937 50%, #0F172A 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 20%, rgba(20, 184, 166, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 80%, rgba(20, 184, 166, 0.05) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        
+        /* Glassmorphism effects */
+        .glass-dark {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #1F2937;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: #14B8A6;
+            border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0D9488;
+        }
+        
+        /* Filter buttons */
+        .filter-btn {
+            transition: all 0.3s ease;
+        }
+        
+        .filter-btn:hover {
+            transform: translateY(-2px);
+        }
+        
+        /* Case study cards */
+        .case-study-card {
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .case-study-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(20, 184, 166, 0.1);
+        }
+        
+        .case-study-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(20, 184, 166, 0.1), transparent);
+            transition: left 0.5s ease;
+        }
+        
+        .case-study-card:hover::before {
+            left: 100%;
+        }
+        
+        /* ROI indicator */
+        .roi-indicator {
+            background: linear-gradient(135deg, #14B8A6, #0D9488);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 800;
+        }
+    </style>
+</head>
+<body class="bg-navy text-white font-body">
+    <!-- Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass-dark">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-teal-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-chart-line text-white text-lg"></i>
+                    </div>
+                    <span class="text-xl font-display font-bold text-white">VuAnalytics</span>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">About</a>
+                    <a href="services.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Services</a>
+                    <a href="case-studies.html" class="text-white hover:text-teal-400 transition-colors font-medium">Case Studies</a>
+                    <a href="insights.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Insights</a>
+                    <a href="contact.html" class="bg-teal-600 hover:bg-teal-700 text-white px-6 py-2 rounded-lg transition-colors font-medium">Contact</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="index.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">About</a>
+                    <a href="services.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Services</a>
+                    <a href="case-studies.html" class="text-white hover:text-teal-400 transition-colors font-medium">Case Studies</a>
+                    <a href="insights.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Insights</a>
+                    <a href="contact.html" class="bg-teal-600 hover:bg-teal-700 text-white px-6 py-2 rounded-lg transition-colors font-medium text-center">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg pt-32 pb-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-4xl md:text-6xl font-display font-bold text-white mb-6 animate-on-scroll">
+                    Success Stories
+                </h1>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto animate-on-scroll">
+                    Real results from our partnerships with ambitious organizations across industries. See how we've helped transform data into strategic advantage.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="py-12 bg-charcoal">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-wrap justify-center gap-4">
+                <button class="filter-btn bg-teal-600 text-white px-6 py-3 rounded-lg font-medium transition-all" data-filter="all">
+                    All Industries
+                </button>
+                <button class="filter-btn bg-gray-700 text-gray-300 hover:bg-gray-600 px-6 py-3 rounded-lg font-medium transition-all" data-filter="fmcg-manufacturing">
+                    FMCG Manufacturing
+                </button>
+                <button class="filter-btn bg-gray-700 text-gray-300 hover:bg-gray-600 px-6 py-3 rounded-lg font-medium transition-all" data-filter="retail-qsr">
+                    Retail & QSR
+                </button>
+                <button class="filter-btn bg-gray-700 text-gray-300 hover:bg-gray-600 px-6 py-3 rounded-lg font-medium transition-all" data-filter="pharmaceuticals">
+                    Pharmaceuticals
+                </button>
+                <button class="filter-btn bg-gray-700 text-gray-300 hover:bg-gray-600 px-6 py-3 rounded-lg font-medium transition-all" data-filter="manufacturing">
+                    Manufacturing
+                </button>
+                <button class="filter-btn bg-gray-700 text-gray-300 hover:bg-gray-600 px-6 py-3 rounded-lg font-medium transition-all" data-filter="d2c-ecommerce">
+                    D2C & E-commerce
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Grid -->
+    <section class="py-20 bg-navy">
+        <div class="container mx-auto px-6">
+            <div id="case-studies-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Case Study 1: FMCG Portfolio Rationalization -->
+                <div class="case-study-card filterable-item bg-gray-800 rounded-lg overflow-hidden animate-on-scroll" data-categories="fmcg-manufacturing">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs bg-teal-600 text-white px-3 py-1 rounded-full font-medium">FMCG Manufacturing</span>
+                            <span class="text-xs text-gray-400">12 weeks</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Portfolio Rationalization for FMCG Leader</h3>
+                        <p class="text-gray-300 mb-4 text-sm leading-relaxed">
+                            Complex SKU portfolio with 40+ variants, unclear demand patterns, margin erosion from slow movers
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-4">
+                            <div class="text-center p-3 bg-gray-700 rounded-lg">
+                                <div class="text-2xl font-bold roi-indicator">25%</div>
+                                <div class="text-xs text-gray-400">SKU Reduction</div>
+                            </div>
+                            <div class="text-center p-3 bg-gray-700 rounded-lg">
+                                <div class="text-2xl font-bold roi-indicator">18%</div>
+                                <div class="text-xs text-gray-400">Margin Improvement</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-teal-400 font-bold text-lg">ROI: 480%</span>
+                            <div class="text-xs text-gray-400">
+                                <i class="fas fa-coins mr-1"></i>
+                                ₹3.2 Cr savings
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Python</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Databricks</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Power BI</span>
+                        </div>
+                        <button class="w-full bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg font-medium transition-colors">
+                            Read Full Case Study
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Case Study 2: Retail Personalization -->
+                <div class="case-study-card filterable-item bg-gray-800 rounded-lg overflow-hidden animate-on-scroll" data-categories="retail-qsr">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs bg-blue-600 text-white px-3 py-1 rounded-full font-medium">Regional Retail - QSR</span>
+                            <span class="text-xs text-gray-400">8 weeks</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">AI-Powered Personalization Engine</h3>
+                        <p class="text-gray-300 mb-4 text-sm leading-relaxed">
+                            Generic promotions leading to customer fatigue, low repeat purchase rates, limited personalization capabilities
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-4">
+                            <div class="text-center p-3 bg-gray-700 rounded-lg">
+                                <div class="text-2xl font-bold roi-indicator">35%</div>
+                                <div class="text-xs text-gray-400">Repeat Rate Increase</div>
+                            </div>
+                            <div class="text-center p-3 bg-gray-700 rounded-lg">
+                                <div class="text-2xl font-bold roi-indicator">22%</div>
+                                <div class="text-xs text-gray-400">Order Value Improvement</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-teal-400 font-bold text-lg">ROI: 650%</span>
+                            <div class="text-xs text-gray-400">
+                                <i class="fas fa-chart-line mr-1"></i>
+                                28% LTV boost
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">TensorFlow</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Kafka</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">React</span>
+                        </div>
+                        <button class="w-full bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg font-medium transition-colors">
+                            Read Full Case Study
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Case Study 3: Pharma Territory Optimization -->
+                <div class="case-study-card filterable-item bg-gray-800 rounded-lg overflow-hidden animate-on-scroll" data-categories="pharmaceuticals">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs bg-green-600 text-white px-3 py-1 rounded-full font-medium">Pharmaceutical Manufacturing</span>
+                            <span class="text-xs text-gray-400">10 weeks</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Sales Territory & Incentive Optimization</h3>
+                        <p class="text-gray-300 mb-4 text-sm leading-relaxed">
+                            Inconsistent field force performance, outdated territory design, misaligned incentive structures
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-4">
+                            <div class="text-center p-3 bg-gray-700 rounded-lg">
+                                <div class="text-2xl font-bold roi-indicator">32%</div>
+                                <div class="text-xs text-gray-400">Coverage Improvement</div>
+                            </div>
+                            <div class="text-center p-3 bg-gray-700 rounded-lg">
+                                <div class="text-2xl font-bold roi-indicator">45%</div>
+                                <div class="text-xs text-gray-400">Rep Satisfaction</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-teal-400 font-bold text-lg">ROI: 520%</span>
+                            <div class="text-xs text-gray-400">
+                                <i class="fas fa-users mr-1"></i>
+                                20% less attrition
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">R</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Shiny</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">QGIS</span>
+                        </div>
+                        <button class="w-full bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg font-medium transition-colors">
+                            Read Full Case Study
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Case Study 4: Distributor Forecasting -->
+                <div class="case-study-card filterable-item bg-gray-800 rounded-lg overflow-hidden animate-on-scroll" data-categories="pharmaceuticals">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs bg-purple-600 text-white px-3 py-1 rounded-full font-medium">Pharmaceutical Distribution</span>
+                            <span class="text-xs text-gray-400">6 weeks</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Demand Forecasting & Inventory Optimization</h3>
+                        <p class="text-gray-300 mb-4 text-sm leading-relaxed">
+                            High inventory carrying costs, frequent stockouts, unpredictable demand patterns across 500+ SKUs
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-4">
+                            <div class="text-center p-3 bg-gray-700 rounded-lg">
+                                <div class="text-2xl font-bold roi-indicator">40%</div>
+                                <div class="text-xs text-gray-400">Stockout Reduction</div>
+                            </div>
+                            <div class="text-center p-3 bg-gray-700 rounded-lg">
+                                <div class="text-2xl font-bold roi-indicator">25%</div>
+                                <div class="text-xs text-gray-400">Inventory Cost Decrease</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-teal-400 font-bold text-lg">ROI: 720%</span>
+                            <div class="text-xs text-gray-400">
+                                <i class="fas fa-warehouse mr-1"></i>
+                                ₹1.8 Cr annual savings
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Prophet</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Spark</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Tableau</span>
+                        </div>
+                        <button class="w-full bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg font-medium transition-colors">
+                            Read Full Case Study
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Case Study 5: Manufacturing Quality -->
+                <div class="case-study-card filterable-item bg-gray-800 rounded-lg overflow-hidden animate-on-scroll" data-categories="manufacturing">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs bg-orange-600 text-white px-3 py-1 rounded-full font-medium">Auto Components Manufacturing</span>
+                            <span class="text-xs text-gray-400">14 weeks</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Quality Analytics & Process Optimization</h3>
+                        <p class="text-gray-300 mb-4 text-sm leading-relaxed">
+                            High defect rates, inconsistent quality across shifts, root cause analysis taking weeks
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-4">
+                            <div class="text-center p-3 bg-gray-700 rounded-lg">
+                                <div class="text-2xl font-bold roi-indicator">60%</div>
+                                <div class="text-xs text-gray-400">Defect Rate Reduction</div>
+                            </div>
+                            <div class="text-center p-3 bg-gray-700 rounded-lg">
+                                <div class="text-2xl font-bold roi-indicator">35%</div>
+                                <div class="text-xs text-gray-400">First-Pass Yield Improvement</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-teal-400 font-bold text-lg">ROI: 580%</span>
+                            <div class="text-xs text-gray-400">
+                                <i class="fas fa-tools mr-1"></i>
+                                ₹2.1 Cr quality savings
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Python</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">scikit-learn</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Grafana</span>
+                        </div>
+                        <button class="w-full bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg font-medium transition-colors">
+                            Read Full Case Study
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Case Study 6: D2C Retention -->
+                <div class="case-study-card filterable-item bg-gray-800 rounded-lg overflow-hidden animate-on-scroll" data-categories="d2c-ecommerce">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs bg-pink-600 text-white px-3 py-1 rounded-full font-medium">D2C Beauty & Wellness</span>
+                            <span class="text-xs text-gray-400">8 weeks</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Customer Retention & LTV Optimization</h3>
+                        <p class="text-gray-300 mb-4 text-sm leading-relaxed">
+                            High customer acquisition costs, declining repeat rates, unclear incrementality of marketing spend
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-4">
+                            <div class="text-center p-3 bg-gray-700 rounded-lg">
+                                <div class="text-2xl font-bold roi-indicator">45%</div>
+                                <div class="text-xs text-gray-400">90-Day Retention</div>
+                            </div>
+                            <div class="text-center p-3 bg-gray-700 rounded-lg">
+                                <div class="text-2xl font-bold roi-indicator">30%</div>
+                                <div class="text-xs text-gray-400">CAC Reduction</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-teal-400 font-bold text-lg">ROI: 890%</span>
+                            <div class="text-xs text-gray-400">
+                                <i class="fas fa-heart mr-1"></i>
+                                38% LTV increase
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Airflow</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Redis</span>
+                            <span class="bg-gray-700 text-gray-300 px-2 py-1 rounded text-xs">Segment</span>
+                        </div>
+                        <button class="w-full bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg font-medium transition-colors">
+                            Read Full Case Study
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Summary Section -->
+    <section class="py-20 bg-charcoal">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6 animate-on-scroll">Proven Results</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto animate-on-scroll">
+                    Across industries and use cases, we consistently deliver measurable business impact.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center animate-on-scroll">
+                    <div class="w-20 h-20 bg-gradient-to-br from-teal-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-chart-line text-white text-2xl"></i>
+                    </div>
+                    <div class="text-4xl font-bold text-teal-400 mb-2 counter" data-target="580">0</div>
+                    <div class="text-sm text-gray-400 uppercase tracking-wide">Average ROI %</div>
+                </div>
+                
+                <div class="text-center animate-on-scroll">
+                    <div class="w-20 h-20 bg-gradient-to-br from-teal-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-clock text-white text-2xl"></i>
+                    </div>
+                    <div class="text-4xl font-bold text-teal-400 mb-2 counter" data-target="10">0</div>
+                    <div class="text-sm text-gray-400 uppercase tracking-wide">Average Weeks to Value</div>
+                </div>
+                
+                <div class="text-center animate-on-scroll">
+                    <div class="w-20 h-20 bg-gradient-to-br from-teal-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-smile text-white text-2xl"></i>
+                    </div>
+                    <div class="text-4xl font-bold text-teal-400 mb-2 counter" data-target="95">0</div>
+                    <div class="text-sm text-gray-400 uppercase tracking-wide">Client Satisfaction %</div>
+                </div>
+                
+                <div class="text-center animate-on-scroll">
+                    <div class="w-20 h-20 bg-gradient-to-br from-teal-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-rocket text-white text-2xl"></i>
+                    </div>
+                    <div class="text-4xl font-bold text-teal-400 mb-2 counter" data-target="50">0</div>
+                    <div class="text-sm text-gray-400 uppercase tracking-wide">Projects Delivered</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-teal-600 to-blue-600">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-display font-bold text-white mb-6 animate-on-scroll">
+                    Ready to Write Your Success Story?
+                </h2>
+                <p class="text-xl text-white mb-8 animate-on-scroll">
+                    Let's discuss how we can help you achieve similar results for your organization.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center animate-on-scroll">
+                    <a href="contact.html" class="bg-white text-teal-600 hover:bg-gray-100 px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300">
+                        Start Your Project
+                    </a>
+                    <a href="services.html" class="border-2 border-white text-white hover:bg-white hover:text-teal-600 px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300">
+                        Explore Our Services
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 bg-teal-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-chart-line text-white text-lg"></i>
+                        </div>
+                        <span class="text-xl font-display font-bold text-white">VuAnalytics</span>
+                    </div>
+                    <p class="text-gray-300 mb-6 max-w-md">
+                        VuAnalytics is a next-generation consulting partner built at the intersection of strategy, AI, and execution. We help ambitious organizations turn their data ecosystems into engines of growth and transformation.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-teal-400 transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-teal-400 transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-teal-400 transition-colors">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-300 hover:text-teal-400 transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-teal-400 transition-colors">Services</a></li>
+                        <li><a href="case-studies.html" class="text-gray-300 hover:text-teal-400 transition-colors">Case Studies</a></li>
+                        <li><a href="insights.html" class="text-gray-300 hover:text-teal-400 transition-colors">Insights</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-teal-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Stay Updated</h4>
+                    <p class="text-gray-300 mb-4 text-sm">Get the latest insights on AI and analytics.</p>
+                    <form id="newsletter-form" class="flex">
+                        <input type="email" placeholder="Your email" class="bg-gray-800 text-white px-4 py-2 rounded-l-lg flex-1 focus:outline-none focus:ring-2 focus:ring-teal-500" required>
+                        <button type="submit" class="bg-teal-600 hover:bg-teal-700 text-white px-4 py-2 rounded-r-lg transition-colors">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400 text-sm">
+                    © 2024 VuAnalytics. All rights reserved. | Privacy Policy | Terms of Service
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.4.3/echarts.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
