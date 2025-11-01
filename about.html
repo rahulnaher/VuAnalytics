@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About VuAnalytics - Our Story, Mission & Team</title>
+    <meta name="description" content="Learn about VuAnalytics' mission to bridge business strategy and AI-driven execution. Meet our leadership team and discover our core values.">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="About VuAnalytics - Our Story, Mission & Team">
+    <meta property="og:description" content="Learn about VuAnalytics' mission to bridge business strategy and AI-driven execution.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vuanalytics.com/about.html">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About VuAnalytics - Our Story, Mission & Team">
+    <meta name="twitter:description" content="Learn about VuAnalytics' mission to bridge business strategy and AI-driven execution.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'display': ['Space Grotesk', 'sans-serif'],
+                        'body': ['Inter', 'sans-serif']
+                    },
+                    colors: {
+                        'navy': '#0F172A',
+                        'teal': '#14B8A6',
+                        'graphite': '#374151',
+                        'charcoal': '#1F2937'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Styles -->
+    <style>
+        /* Custom animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        /* Scroll animations */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+        
+        .animate-on-scroll.animate-in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Background effects */
+        .hero-bg {
+            background: linear-gradient(135deg, #0F172A 0%, #1F2937 50%, #0F172A 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 20%, rgba(20, 184, 166, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 80%, rgba(20, 184, 166, 0.05) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        
+        /* Glassmorphism effects */
+        .glass-dark {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #1F2937;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: #14B8A6;
+            border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0D9488;
+        }
+        
+        /* Timeline styles */
+        .timeline-item {
+            position: relative;
+            padding-left: 2rem;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.5rem;
+            width: 12px;
+            height: 12px;
+            background: #14B8A6;
+            border-radius: 50%;
+            border: 3px solid #0F172A;
+        }
+        
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            left: 5px;
+            top: 1.5rem;
+            width: 2px;
+            height: calc(100% - 1rem);
+            background: #374151;
+        }
+        
+        .timeline-item:last-child::after {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-navy text-white font-body">
+    <!-- Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass-dark">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-teal-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-chart-line text-white text-lg"></i>
+                    </div>
+                    <span class="text-xl font-display font-bold text-white">VuAnalytics</span>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Home</a>
+                    <a href="about.html" class="text-white hover:text-teal-400 transition-colors font-medium">About</a>
+                    <a href="services.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Services</a>
+                    <a href="case-studies.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Case Studies</a>
+                    <a href="insights.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Insights</a>
+                    <a href="contact.html" class="bg-teal-600 hover:bg-teal-700 text-white px-6 py-2 rounded-lg transition-colors font-medium">Contact</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="index.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Home</a>
+                    <a href="about.html" class="text-white hover:text-teal-400 transition-colors font-medium">About</a>
+                    <a href="services.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Services</a>
+                    <a href="case-studies.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Case Studies</a>
+                    <a href="insights.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Insights</a>
+                    <a href="contact.html" class="bg-teal-600 hover:bg-teal-700 text-white px-6 py-2 rounded-lg transition-colors font-medium text-center">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg pt-32 pb-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-4xl md:text-6xl font-display font-bold text-white mb-6 animate-on-scroll">
+                    About VuAnalytics
+                </h1>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto animate-on-scroll">
+                    We are a next-generation consulting partner built at the intersection of strategy, AI, and execution, helping ambitious organizations turn their data ecosystems into engines of growth and transformation.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="py-20 bg-charcoal">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="animate-on-scroll">
+                    <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6">Our Story</h2>
+                    <div class="space-y-6 text-gray-300 leading-relaxed">
+                        <p>
+                            VuAnalytics was founded with a simple yet powerful belief: that the future of business belongs to organizations that can effectively bridge the gap between strategic vision and AI-driven execution. In an era where data is abundant but actionable insights are scarce, we saw the need for a different kind of consulting partner.
+                        </p>
+                        <p>
+                            Our journey began with the recognition that most analytics initiatives fail not because of technical limitations, but because they lack strategic alignment, business context, and a clear path to measurable impact. We set out to change that.
+                        </p>
+                        <p>
+                            Today, we work with ambitious organizations across industries, helping them transform their data ecosystems from cost centers into strategic assets that drive sustainable growth and competitive advantage.
+                        </p>
+                    </div>
+                </div>
+                <div class="animate-on-scroll">
+                    <div class="bg-gray-800 rounded-lg p-8">
+                        <h3 class="text-2xl font-bold text-white mb-6">Our Mission</h3>
+                        <blockquote class="text-lg text-gray-300 italic leading-relaxed">
+                            "To democratize advanced analytics and AI, making them accessible, actionable, and valuable for every business decision. We bridge the gap between what companies know they should do with data and what they can actually achieve."
+                        </blockquote>
+                        <div class="mt-6 flex items-center">
+                            <div class="w-12 h-12 bg-teal-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-quote-right text-white"></i>
+                            </div>
+                            <div>
+                                <div class="text-white font-semibold">Rahul Maheshwari</div>
+                                <div class="text-gray-400 text-sm">Founder & Program Lead</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values Section -->
+    <section class="py-20 bg-navy">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6 animate-on-scroll">Our Core Values</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto animate-on-scroll">
+                    The principles that guide everything we do and define how we partner with our clients.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Value 1 -->
+                <div class="bg-gray-800 rounded-lg p-8 animate-on-scroll">
+                    <div class="w-16 h-16 bg-gradient-to-br from-teal-500 to-blue-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-bullseye text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Business Impact First</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Every solution we design starts with the business outcome in mind. We measure success not by technical complexity, but by the tangible value we create for our clients.
+                    </p>
+                </div>
+                
+                <!-- Value 2 -->
+                <div class="bg-gray-800 rounded-lg p-8 animate-on-scroll">
+                    <div class="w-16 h-16 bg-gradient-to-br from-teal-500 to-blue-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-handshake text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Partnership Mindset</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        We don't just deliver projects; we build long-term partnerships. Your success is our success, and we're committed to being there every step of the way.
+                    </p>
+                </div>
+                
+                <!-- Value 3 -->
+                <div class="bg-gray-800 rounded-lg p-8 animate-on-scroll">
+                    <div class="w-16 h-16 bg-gradient-to-br from-teal-500 to-blue-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-lightbulb text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Practical Innovation</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        We balance cutting-edge technology with practical implementation. Innovation is only valuable when it can be deployed, adopted, and scaled effectively.
+                    </p>
+                </div>
+                
+                <!-- Value 4 -->
+                <div class="bg-gray-800 rounded-lg p-8 animate-on-scroll">
+                    <div class="w-16 h-16 bg-gradient-to-br from-teal-500 to-blue-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-users text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Human-Centric Design</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Technology is only as good as its adoption. We design solutions with the end-user in mind, ensuring they're intuitive, accessible, and genuinely helpful.
+                    </p>
+                </div>
+                
+                <!-- Value 5 -->
+                <div class="bg-gray-800 rounded-lg p-8 animate-on-scroll">
+                    <div class="w-16 h-16 bg-gradient-to-br from-teal-500 to-blue-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-shield-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Ethical AI</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        We believe in responsible AI development. Every solution we build considers fairness, transparency, and ethical implications.
+                    </p>
+                </div>
+                
+                <!-- Value 6 -->
+                <div class="bg-gray-800 rounded-lg p-8 animate-on-scroll">
+                    <div class="w-16 h-16 bg-gradient-to-br from-teal-500 to-blue-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-rocket text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Continuous Learning</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        The field of AI and analytics evolves rapidly. We stay at the forefront of innovation, constantly learning and adapting to deliver the best solutions.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Team Section -->
+    <section class="py-20 bg-charcoal">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6 animate-on-scroll">Leadership Team</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto animate-on-scroll">
+                    Meet the experienced professionals leading VuAnalytics' mission to transform businesses through AI and analytics.
+                </p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <!-- Rahul Maheshwari Profile -->
+                <div class="bg-gray-800 rounded-lg p-8 mb-8 animate-on-scroll">
+                    <div class="grid md:grid-cols-3 gap-8 items-center">
+                        <div class="md:col-span-1">
+                            <div class="w-32 h-32 bg-gradient-to-br from-teal-500 to-blue-600 rounded-full flex items-center justify-center mx-auto">
+                                <i class="fas fa-user-tie text-white text-4xl"></i>
+                            </div>
+                        </div>
+                        <div class="md:col-span-2">
+                            <h3 class="text-2xl font-bold text-white mb-2">Rahul Maheshwari</h3>
+                            <p class="text-teal-400 font-semibold mb-4">Founder & Program Lead</p>
+                            <div class="space-y-4 text-gray-300">
+                                <p>
+                                    Rahul brings over 11 years of experience in AI and analytics consulting, having led transformative projects across FMCG, retail, pharmaceuticals, and manufacturing sectors. His expertise spans from strategic data roadmaps to hands-on implementation of advanced analytics solutions.
+                                </p>
+                                <p>
+                                    Prior to founding VuAnalytics, Rahul held leadership roles at major consulting firms where he specialized in Revenue Growth Management, demand forecasting, and digital transformation initiatives. His approach combines deep technical knowledge with business acumen, ensuring every solution delivers measurable impact.
+                                </p>
+                                <div class="flex flex-wrap gap-2 mt-4">
+                                    <span class="bg-gray-700 text-gray-300 px-3 py-1 rounded-full text-sm">AI Strategy</span>
+                                    <span class="bg-gray-700 text-gray-300 px-3 py-1 rounded-full text-sm">RGM Analytics</span>
+                                    <span class="bg-gray-700 text-gray-300 px-3 py-1 rounded-full text-sm">Digital Transformation</span>
+                                    <span class="bg-gray-700 text-gray-300 px-3 py-1 rounded-full text-sm">Change Management</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Philosophy -->
+                <div class="bg-gradient-to-r from-teal-600 to-blue-600 rounded-lg p-8 text-center animate-on-scroll">
+                    <h3 class="text-2xl font-bold text-white mb-4">Our Team Philosophy</h3>
+                    <p class="text-lg text-white leading-relaxed max-w-3xl mx-auto">
+                        We believe in the power of diverse perspectives and collaborative problem-solving. Our team combines expertise across data science, engineering, business strategy, and change management to deliver holistic solutions that work in the real world.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Differentiators Section -->
+    <section class="py-20 bg-navy">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6 animate-on-scroll">What Makes Us Different</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto animate-on-scroll">
+                    Our unique approach combines strategic consulting depth with technical execution capability.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="animate-on-scroll">
+                    <div class="space-y-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-teal-600 rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-rocket text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-white mb-2">Speed × Governance × ROI</h3>
+                                <p class="text-gray-300">Our proprietary framework balances rapid deployment with enterprise-grade governance, ensuring every project delivers measurable ROI from day one.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-teal-600 rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-puzzle-piece text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-white mb-2">Vu Framework™</h3>
+                                <p class="text-gray-300">Our integrated suite of accelerators including VuClarity™ for insights, VuOps™ for operations, VuGovern™ for governance, and VuLift™ for ROI measurement.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-teal-600 rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-users text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-white mb-2">Adoption-First Design</h3>
+                                <p class="text-gray-300">Every solution is designed for real-world adoption, with change management built-in from the start, not as an afterthought.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-teal-600 rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-chart-line text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-white mb-2">Industry Deep Expertise</h3>
+                                <p class="text-gray-300">We combine analytics expertise with deep industry knowledge across FMCG, retail, pharmaceuticals, manufacturing, and D2C sectors.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="animate-on-scroll">
+                    <div class="bg-gray-800 rounded-lg p-8">
+                        <h3 class="text-2xl font-bold text-white mb-6">Our Approach</h3>
+                        <div class="space-y-6">
+                            <div class="border-l-4 border-teal-600 pl-6">
+                                <h4 class="text-lg font-semibold text-white mb-2">1. Strategic Alignment</h4>
+                                <p class="text-gray-300 text-sm">We start with business objectives, not technology capabilities.</p>
+                            </div>
+                            <div class="border-l-4 border-teal-600 pl-6">
+                                <h4 class="text-lg font-semibold text-white mb-2">2. Rapid Prototyping</h4>
+                                <p class="text-gray-300 text-sm">Quick wins that demonstrate value and build momentum.</p>
+                            </div>
+                            <div class="border-l-4 border-teal-600 pl-6">
+                                <h4 class="text-lg font-semibold text-white mb-2">3. Scalable Architecture</h4>
+                                <p class="text-gray-300 text-sm">Built for growth with enterprise-grade reliability.</p>
+                            </div>
+                            <div class="border-l-4 border-teal-600 pl-6">
+                                <h4 class="text-lg font-semibold text-white mb-2">4. Continuous Optimization</h4>
+                                <p class="text-gray-300 text-sm">Ongoing refinement based on real-world performance data.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-teal-600 to-blue-600">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-display font-bold text-white mb-6 animate-on-scroll">
+                    Ready to Work Together?
+                </h2>
+                <p class="text-xl text-white mb-8 animate-on-scroll">
+                    Let's discuss how our unique approach can help transform your business through AI and analytics.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center animate-on-scroll">
+                    <a href="contact.html" class="bg-white text-teal-600 hover:bg-gray-100 px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300">
+                        Start a Conversation
+                    </a>
+                    <a href="services.html" class="border-2 border-white text-white hover:bg-white hover:text-teal-600 px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300">
+                        Explore Our Services
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 bg-teal-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-chart-line text-white text-lg"></i>
+                        </div>
+                        <span class="text-xl font-display font-bold text-white">VuAnalytics</span>
+                    </div>
+                    <p class="text-gray-300 mb-6 max-w-md">
+                        VuAnalytics is a next-generation consulting partner built at the intersection of strategy, AI, and execution. We help ambitious organizations turn their data ecosystems into engines of growth and transformation.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-teal-400 transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-teal-400 transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-teal-400 transition-colors">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-300 hover:text-teal-400 transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-teal-400 transition-colors">Services</a></li>
+                        <li><a href="case-studies.html" class="text-gray-300 hover:text-teal-400 transition-colors">Case Studies</a></li>
+                        <li><a href="insights.html" class="text-gray-300 hover:text-teal-400 transition-colors">Insights</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-teal-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Stay Updated</h4>
+                    <p class="text-gray-300 mb-4 text-sm">Get the latest insights on AI and analytics.</p>
+                    <form id="newsletter-form" class="flex">
+                        <input type="email" placeholder="Your email" class="bg-gray-800 text-white px-4 py-2 rounded-l-lg flex-1 focus:outline-none focus:ring-2 focus:ring-teal-500" required>
+                        <button type="submit" class="bg-teal-600 hover:bg-teal-700 text-white px-4 py-2 rounded-r-lg transition-colors">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400 text-sm">
+                    © 2024 VuAnalytics. All rights reserved. | Privacy Policy | Terms of Service
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.4.3/echarts.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

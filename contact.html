@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact VuAnalytics - Let's Start Your Analytics Journey</title>
+    <meta name="description" content="Get in touch with VuAnalytics to discuss your AI and analytics needs. Book a consultation and start transforming your business with data-driven insights.">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Contact VuAnalytics - Let's Start Your Analytics Journey">
+    <meta property="og:description" content="Get in touch to discuss your AI and analytics needs.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vuanalytics.com/contact.html">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Contact VuAnalytics - Let's Start Your Analytics Journey">
+    <meta name="twitter:description" content="Get in touch to discuss your AI and analytics needs.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'display': ['Space Grotesk', 'sans-serif'],
+                        'body': ['Inter', 'sans-serif']
+                    },
+                    colors: {
+                        'navy': '#0F172A',
+                        'teal': '#14B8A6',
+                        'graphite': '#374151',
+                        'charcoal': '#1F2937'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Styles -->
+    <style>
+        /* Custom animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translate-Y(-20px); }
+        }
+        
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        /* Scroll animations */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+        
+        .animate-on-scroll.animate-in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Background effects */
+        .hero-bg {
+            background: linear-gradient(135deg, #0F172A 0%, #1F2937 50%, #0F172A 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 20%, rgba(20, 184, 166, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 80%, rgba(20, 184, 166, 0.05) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        
+        /* Glassmorphism effects */
+        .glass-dark {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #1F2937;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: #14B8A6;
+            border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0D9488;
+        }
+        
+        /* Form styles */
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-input {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            background: #374151;
+            border: 1px solid #4B5563;
+            border-radius: 0.5rem;
+            color: white;
+            transition: all 0.3s ease;
+        }
+        
+        .form-input:focus {
+            outline: none;
+            border-color: #14B8A6;
+            box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.1);
+        }
+        
+        .form-input::placeholder {
+            color: #9CA3AF;
+        }
+        
+        .form-error {
+            color: #EF4444;
+            font-size: 0.875rem;
+            margin-top: 0.5rem;
+        }
+        
+        .contact-card {
+            transition: all 0.3s ease;
+        }
+        
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(20, 184, 166, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-navy text-white font-body">
+    <!-- Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass-dark">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-teal-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-chart-line text-white text-lg"></i>
+                    </div>
+                    <span class="text-xl font-display font-bold text-white">VuAnalytics</span>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">About</a>
+                    <a href="services.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Services</a>
+                    <a href="case-studies.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Case Studies</a>
+                    <a href="insights.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Insights</a>
+                    <a href="contact.html" class="bg-teal-600 hover:bg-teal-700 text-white px-6 py-2 rounded-lg transition-colors font-medium">Contact</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="index.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">About</a>
+                    <a href="services.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Services</a>
+                    <a href="case-studies.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Case Studies</a>
+                    <a href="insights.html" class="text-gray-300 hover:text-teal-400 transition-colors font-medium">Insights</a>
+                    <a href="contact.html" class="bg-teal-600 hover:bg-teal-700 text-white px-6 py-2 rounded-lg transition-colors font-medium text-center">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg pt-32 pb-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-4xl md:text-6xl font-display font-bold text-white mb-6 animate-on-scroll">
+                    Let's Start Your Journey
+                </h1>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto animate-on-scroll">
+                    Ready to transform your business with AI and analytics? Get in touch with our experts to discuss your challenges and explore how we can help you achieve your goals.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Methods Section -->
+    <section class="py-20 bg-charcoal">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Email Contact -->
+                <div class="contact-card bg-gray-800 rounded-lg p-8 text-center animate-on-scroll">
+                    <div class="w-16 h-16 bg-gradient-to-br from-teal-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-envelope text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Email Us</h3>
+                    <p class="text-gray-300 mb-4">
+                        Send us your questions or project requirements. We'll get back to you within 24 hours.
+                    </p>
+                    <a href="mailto:hello@vuanalytics.com" class="text-teal-400 hover:text-teal-300 font-semibold transition-colors">
+                        hello@vuanalytics.com
+                    </a>
+                </div>
+
+                <!-- Phone Contact -->
+                <div class="contact-card bg-gray-800 rounded-lg p-8 text-center animate-on-scroll">
+                    <div class="w-16 h-16 bg-gradient-to-br from-teal-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-phone text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Call Us</h3>
+                    <p class="text-gray-300 mb-4">
+                        Prefer to talk? Schedule a call with our experts to discuss your needs.
+                    </p>
+                    <a href="tel:+91-9876543210" class="text-teal-400 hover:text-teal-300 font-semibold transition-colors">
+                        +91 98765 43210
+                    </a>
+                </div>
+
+                <!-- LinkedIn Contact -->
+                <div class="contact-card bg-gray-800 rounded-lg p-8 text-center animate-on-scroll">
+                    <div class="w-16 h-16 bg-gradient-to-br from-teal-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fab fa-linkedin text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Connect on LinkedIn</h3>
+                    <p class="text-gray-300 mb-4">
+                        Follow us for the latest insights and updates on AI and analytics.
+                    </p>
+                    <a href="#" class="text-teal-400 hover:text-teal-300 font-semibold transition-colors">
+                        VuAnalytics LinkedIn
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="py-20 bg-navy">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6 animate-on-scroll">
+                        Tell Us About Your Project
+                    </h2>
+                    <p class="text-xl text-gray-300 animate-on-scroll">
+                        Fill out the form below and we'll get back to you with a customized proposal.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-800 rounded-lg p-8 animate-on-scroll">
+                    <form id="contact-form" class="space-y-6">
+                        <!-- Personal Information -->
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="form-group">
+                                <label for="name" class="block text-white font-semibold mb-2">Full Name *</label>
+                                <input type="text" id="name" name="name" class="form-input" placeholder="Enter your full name" required>
+                                <div id="name-error" class="form-error hidden"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="block text-white font-semibold mb-2">Email Address *</label>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="Enter your email address" required>
+                                <div id="email-error" class="form-error hidden"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Company Information -->
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="form-group">
+                                <label for="company" class="block text-white font-semibold mb-2">Company Name *</label>
+                                <input type="text" id="company" name="company" class="form-input" placeholder="Enter your company name" required>
+                                <div id="company-error" class="form-error hidden"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="role" class="block text-white font-semibold mb-2">Your Role</label>
+                                <select id="role" name="role" class="form-input">
+                                    <option value="">Select your role</option>
+                                    <option value="ceo">CEO/Founder</option>
+                                    <option value="cdo">Chief Data Officer</option>
+                                    <option value="cto">CTO/Technical Leader</option>
+                                    <option value="vp">VP/Director</option>
+                                    <option value="manager">Manager</option>
+                                    <option value="analyst">Data Analyst</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <!-- Project Information -->
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="form-group">
+                                <label for="industry" class="block text-white font-semibold mb-2">Industry</label>
+                                <select id="industry" name="industry" class="form-input">
+                                    <option value="">Select your industry</option>
+                                    <option value="fmcg">FMCG Manufacturing</option>
+                                    <option value="retail">Retail & QSR</option>
+                                    <option value="pharma">Pharmaceuticals</option>
+                                    <option value="manufacturing">Manufacturing</option>
+                                    <option value="d2c">D2C & E-commerce</option>
+                                    <option value="logistics">Logistics & Distribution</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="budget" class="block text-white font-semibold mb-2">Project Budget Range</label>
+                                <select id="budget" name="budget" class="form-input">
+                                    <option value="">Select budget range</option>
+                                    <option value="50k-100k">₹50K - ₹100K</option>
+                                    <option value="100k-500k">₹100K - ₹500K</option>
+                                    <option value="500k-1m">₹500K - ₹1M</option>
+                                    <option value="1m-5m">₹1M - ₹5M</option>
+                                    <option value="5m+">₹5M+</option>
+                                    <option value="discuss">Let's discuss</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <!-- Services Interested -->
+                        <div class="form-group">
+                            <label class="block text-white font-semibold mb-2">Services of Interest</label>
+                            <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+                                <label class="flex items-center">
+                                    <input type="checkbox" name="services" value="data-strategy" class="mr-2">
+                                    <span class="text-gray-300 text-sm">Data & AI Strategy</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" name="services" value="advanced-analytics" class="mr-2">
+                                    <span class="text-gray-300 text-sm">Advanced Analytics</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" name="services" value="cloud-engineering" class="mr-2">
+                                    <span class="text-gray-300 text-sm">Cloud & Data Engineering</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" name="services" value="digital-transformation" class="mr-2">
+                                    <span class="text-gray-300 text-sm">Digital Transformation</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" name="services" value="insights-platforms" class="mr-2">
+                                    <span class="text-gray-300 text-sm">Insights Platforms</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" name="services" value="training" class="mr-2">
+                                    <span class="text-gray-300 text-sm">Training & Capability</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- Project Description -->
+                        <div class="form-group">
+                            <label for="message" class="block text-white font-semibold mb-2">Project Description *</label>
+                            <textarea id="message" name="message" rows="5" class="form-input" placeholder="Tell us about your project, challenges, and what you hope to achieve..." required></textarea>
+                            <div id="message-error" class="form-error hidden"></div>
+                        </div>
+                        
+                        <!-- Timeline -->
+                        <div class="form-group">
+                            <label for="timeline" class="block text-white font-semibold mb-2">Desired Timeline</label>
+                            <select id="timeline" name="timeline" class="form-input">
+                                <option value="">Select timeline</option>
+                                <option value="asap">ASAP</option>
+                                <option value="1-3months">1-3 months</option>
+                                <option value="3-6months">3-6 months</option>
+                                <option value="6-12months">6-12 months</option>
+                                <option value="flexible">Flexible</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Submit Button -->
+                        <div class="text-center">
+                            <button type="submit" class="bg-teal-600 hover:bg-teal-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300">
+                                <i class="fas fa-paper-plane mr-2"></i>
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-charcoal">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6 animate-on-scroll">
+                        Frequently Asked Questions
+                    </h2>
+                    <p class="text-xl text-gray-300 animate-on-scroll">
+                        Common questions about working with VuAnalytics.
+                    </p>
+                </div>
+                
+                <div class="space-y-6">
+                    <!-- FAQ Item 1 -->
+                    <div class="bg-gray-800 rounded-lg p-6 animate-on-scroll">
+                        <h3 class="text-xl font-bold text-white mb-3">How long does a typical project take?</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            Project timelines vary based on scope and complexity. Quick wins and prototypes can be delivered in 4-8 weeks, while comprehensive transformations typically take 3-6 months. We always start with a rapid assessment to identify quick wins that can deliver value within weeks.
+                        </p>
+                    </div>
+                    
+                    <!-- FAQ Item 2 -->
+                    <div class="bg-gray-800 rounded-lg p-6 animate-on-scroll">
+                        <h3 class="text-xl font-bold text-white mb-3">What's your typical engagement model?</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            We offer flexible engagement models including project-based consulting, retained partnerships, and capability-building programs. Our approach combines strategic consulting with hands-on implementation to ensure tangible results.
+                        </p>
+                    </div>
+                    
+                    <!-- FAQ Item 3 -->
+                    <div class="bg-gray-800 rounded-lg p-6 animate-on-scroll">
+                        <h3 class="text-xl font-bold text-white mb-3">Do you work with companies of all sizes?</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            Yes! We work with organizations ranging from mid-market companies (₹50Cr+ revenue) to large enterprises. Our solutions are scalable and tailored to each client's specific needs and maturity level.
+                        </p>
+                    </div>
+                    
+                    <!-- FAQ Item 4 -->
+                    <div class="bg-gray-800 rounded-lg p-6 animate-on-scroll">
+                        <h3 class="text-xl font-bold text-white mb-3">What industries do you specialize in?</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            We have deep expertise in FMCG manufacturing, retail & QSR, pharmaceuticals, manufacturing, D2C brands, and logistics. Our frameworks are industry-agnostic but tailored to sector-specific challenges and opportunities.
+                        </p>
+                    </div>
+                    
+                    <!-- FAQ Item 5 -->
+                    <div class="bg-gray-800 rounded-lg p-6 animate-on-scroll">
+                        <h3 class="text-xl font-bold text-white mb-3">How do you ensure project success?</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            Our success formula combines strategic alignment, adoption-first design, and measurable outcomes. We use our proprietary Vu Framework™ to ensure speed, governance, and ROI. Plus, we guarantee knowledge transfer to make your team self-sufficient.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Office Locations Section -->
+    <section class="py-20 bg-navy">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6 animate-on-scroll">
+                    Our Locations
+                </h2>
+                <p class="text-xl text-gray-300 animate-on-scroll">
+                    Serving clients across India with headquarters in the technology hub.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Bengaluru Office -->
+                <div class="bg-gray-800 rounded-lg p-8 animate-on-scroll">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-map-marker-alt text-teal-400 text-2xl mr-3"></i>
+                        <h3 class="text-xl font-bold text-white">Bengaluru (HQ)</h3>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        The Silicon Valley of India, our headquarters where innovation meets execution.
+                    </p>
+                    <div class="space-y-2 text-gray-300">
+                        <p><i class="fas fa-building mr-2"></i>Indiranagar, Bengaluru</p>
+                        <p><i class="fas fa-clock mr-2"></i>Mon-Fri: 9:00 AM - 6:00 PM</p>
+                        <p><i class="fas fa-phone mr-2"></i>+91 80 1234 5678</p>
+                    </div>
+                </div>
+                
+                <!-- Mumbai Office -->
+                <div class="bg-gray-800 rounded-lg p-8 animate-on-scroll">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-map-marker-alt text-teal-400 text-2xl mr-3"></i>
+                        <h3 class="text-xl font-bold text-white">Mumbai</h3>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        Serving the financial capital with cutting-edge analytics solutions.
+                    </p>
+                    <div class="space-y-2 text-gray-300">
+                        <p><i class="fas fa-building mr-2"></i>Bandra Kurla Complex, Mumbai</p>
+                        <p><i class="fas fa-clock mr-2"></i>Mon-Fri: 9:00 AM - 6:00 PM</p>
+                        <p><i class="fas fa-phone mr-2"></i>+91 22 1234 5678</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-teal-600 to-blue-600">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-display font-bold text-white mb-6 animate-on-scroll">
+                    Ready to Get Started?
+                </h2>
+                <p class="text-xl text-white mb-8 animate-on-scroll">
+                    Join the growing list of companies that have transformed their business with VuAnalytics.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center animate-on-scroll">
+                    <a href="#contact-form" class="bg-white text-teal-600 hover:bg-gray-100 px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300">
+                        Fill Out Form
+                    </a>
+                    <a href="tel:+91-9876543210" class="border-2 border-white text-white hover:bg-white hover:text-teal-600 px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300">
+                        Call Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 bg-teal-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-chart-line text-white text-lg"></i>
+                        </div>
+                        <span class="text-xl font-display font-bold text-white">VuAnalytics</span>
+                    </div>
+                    <p class="text-gray-300 mb-6 max-w-md">
+                        VuAnalytics is a next-generation consulting partner built at the intersection of strategy, AI, and execution. We help ambitious organizations turn their data ecosystems into engines of growth and transformation.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-teal-400 transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-teal-400 transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-teal-400 transition-colors">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-300 hover:text-teal-400 transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-teal-400 transition-colors">Services</a></li>
+                        <li><a href="case-studies.html" class="text-gray-300 hover:text-teal-400 transition-colors">Case Studies</a></li>
+                        <li><a href="insights.html" class="text-gray-300 hover:text-teal-400 transition-colors">Insights</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-teal-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Stay Updated</h4>
+                    <p class="text-gray-300 mb-4 text-sm">Get the latest insights on AI and analytics.</p>
+                    <form id="newsletter-form" class="flex">
+                        <input type="email" placeholder="Your email" class="bg-gray-800 text-white px-4 py-2 rounded-l-lg flex-1 focus:outline-none focus:ring-2 focus:ring-teal-500" required>
+                        <button type="submit" class="bg-teal-600 hover:bg-teal-700 text-white px-4 py-2 rounded-r-lg transition-colors">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400 text-sm">
+                    © 2024 VuAnalytics. All rights reserved. | Privacy Policy | Terms of Service
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.4.3/echarts.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

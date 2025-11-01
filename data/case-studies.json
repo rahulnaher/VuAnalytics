@@ -1,0 +1,104 @@
+[
+  {
+    "id": "fmcg-rationalization",
+    "title": "Portfolio Rationalization for FMCG Leader",
+    "industry": "FMCG Manufacturing",
+    "client": "₹200 Cr Beverages Company",
+    "challenge": "Complex SKU portfolio with 40+ variants, unclear demand patterns, margin erosion from slow movers",
+    "solution": "Implemented demand-transfer simulation model using VuClarity™ framework, analyzed cross-SKU elasticity patterns, developed rationalization roadmap",
+    "results": [
+      "25% reduction in SKU complexity",
+      "18% improvement in margin per case",
+      "30% faster inventory turnover",
+      "₹3.2 Cr working capital release"
+    ],
+    "technologies": ["Python", "Databricks", "Power BI", "Azure ML"],
+    "timeline": "12 weeks",
+    "roi": "480%"
+  },
+  {
+    "id": "retail-personalization",
+    "title": "AI-Powered Personalization Engine",
+    "industry": "Regional Retail - QSR",
+    "client": "50-store Food Chain",
+    "challenge": "Generic promotions leading to customer fatigue, low repeat purchase rates, limited personalization capabilities",
+    "solution": "Deployed VuPersona™ segmentation engine with next-best-action recommendations, integrated real-time offer optimization",
+    "results": [
+      "35% increase in repeat purchase rate",
+      "22% improvement in average order value",
+      "40% reduction in promotion costs",
+      "28% boost in customer lifetime value"
+    ],
+    "technologies": ["TensorFlow", "Apache Kafka", "React", "PostgreSQL"],
+    "timeline": "8 weeks",
+    "roi": "650%"
+  },
+  {
+    "id": "pharma-territory-optimization",
+    "title": "Sales Territory & Incentive Optimization",
+    "industry": "Pharmaceutical Manufacturing",
+    "client": "Regional Pharma Company",
+    "challenge": "Inconsistent field force performance, outdated territory design, misaligned incentive structures",
+    "solution": "Implemented VuQuota™ territory optimization with dynamic coverage planning, redesigned incentive framework using VuIncent™",
+    "results": [
+      "32% improvement in territory coverage",
+      "45% increase in sales rep satisfaction",
+      "28% growth in market penetration",
+      "20% reduction in attrition rates"
+    ],
+    "technologies": ["R", "Shiny", "QGIS", "Excel VBA"],
+    "timeline": "10 weeks",
+    "roi": "520%"
+  },
+  {
+    "id": "distributor-forecasting",
+    "title": "Demand Forecasting & Inventory Optimization",
+    "industry": "Pharmaceutical Distribution",
+    "client": "Regional Pharma Distributor",
+    "challenge": "High inventory carrying costs, frequent stockouts, unpredictable demand patterns across 500+ SKUs",
+    "solution": "Multi-level forecasting model with exception-based alerts, automated replenishment recommendations, supplier collaboration platform",
+    "results": [
+      "40% reduction in stockout incidents",
+      "25% decrease in inventory holding costs",
+      "15% improvement in fill rates",
+      "₹1.8 Cr annual savings"
+    ],
+    "technologies": ["Prophet", "Apache Spark", "Tableau", "MongoDB"],
+    "timeline": "6 weeks",
+    "roi": "720%"
+  },
+  {
+    "id": "manufacturing-quality",
+    "title": "Quality Analytics & Process Optimization",
+    "industry": "Auto Components Manufacturing",
+    "client": "SME Auto Parts Manufacturer",
+    "challenge": "High defect rates, inconsistent quality across shifts, root cause analysis taking weeks",
+    "solution": "Real-time quality monitoring with signal attribution, predictive defect detection, operator dashboard with actionable insights",
+    "results": [
+      "60% reduction in defect rates",
+      "35% improvement in first-pass yield",
+      "50% faster root cause identification",
+      "₹2.1 Cr annual quality cost savings"
+    ],
+    "technologies": ["Python", "scikit-learn", "InfluxDB", "Grafana"],
+    "timeline": "14 weeks",
+    "roi": "580%"
+  },
+  {
+    "id": "d2c-retention",
+    "title": "Customer Retention & LTV Optimization",
+    "industry": "D2C Beauty & Wellness",
+    "client": "Mid-size Beauty Brand",
+    "challenge": "High customer acquisition costs, declining repeat rates, unclear incrementality of marketing spend",
+    "solution": "VuNBA™ next-best-action engine with cohort uplift analysis, owned-channel orchestration with feedback loops",
+    "results": [
+      "45% improvement in 90-day retention",
+      "30% reduction in customer acquisition cost",
+      "38% increase in customer lifetime value",
+      "25% improvement in marketing ROI"
+    ],
+    "technologies": ["Apache Airflow", "Redis", "Segment", "Mixpanel"],
+    "timeline": "8 weeks",
+    "roi": "890%"
+  }
+]
