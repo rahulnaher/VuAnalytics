@@ -1,0 +1,14 @@
+[
+  {
+    "title": "SKU Rationalization & Demand Transfer Simulation",
+    "summary": "Optimized SKU delisting using Bayesian models and similarity index, retaining 90 % sales."
+  },
+  {
+    "title": "Distributor Data Modernization",
+    "summary": "Migrated legacy systems to Azure-native pipelines and Power BI for real-time visibility."
+  },
+  {
+    "title": "Synthetic Persona GenAI Accelerator",
+    "summary": "Built GPT + GAN-based consumer personas for rapid concept testing and $1 M savings."
+  }
+]

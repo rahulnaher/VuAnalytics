@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "builds": [{ "src": "next.config.js", "use": "@vercel/next" }],
+  "routes": [
+    { "src": "/service/(.*)", "dest": "/services/$1" },
+    { "src": "/insight/(.*)", "dest": "/insights/$1" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "X-XSS-Protection", "value": "1; mode=block" }
+      ]
+    }
+  ],
+  "rewrites": [{ "source": "/home", "destination": "/" }],
+  "redirects": [{ "source": "/index", "destination": "/", "permanent": true }]
+}

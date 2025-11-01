@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "data-ai-strategy",
+    "title": "Data & AI Strategy Consulting",
+    "description": "Define a data-driven vision, prioritize use cases, and align investments to business goals."
+  },
+  {
+    "slug": "advanced-analytics-ml",
+    "title": "Advanced Analytics & Machine Learning",
+    "description": "Demand forecasting, price elasticity, consumer segmentation, and predictive modeling."
+  },
+  {
+    "slug": "cloud-data-engineering",
+    "title": "Cloud & Data Engineering",
+    "description": "Azure-native pipelines, Databricks, Power BI, and modern data platform architecture."
+  },
+  {
+    "slug": "digital-transformation",
+    "title": "Digital Transformation",
+    "description": "Product management, Agile delivery, change management, and automation frameworks."
+  },
+  {
+    "slug": "insights-accelerators",
+    "title": "Insights Platforms & Accelerators",
+    "description": "CapsuleIQ, Synthetic Persona Accelerator, and RGM playbooks for rapid insights."
+  },
+  {
+    "slug": "training-capability",
+    "title": "Training & Capability Building",
+    "description": "Upskill teams in data literacy, Power BI, RGM, and AI enablement."
+  }
+]
